@@ -1,0 +1,21 @@
+[project]
+name = "pizza-delivery-api-tests"
+version = "0.1.0"
+description = "Modular API autotests for Pizza Delivery service with Allure reporting"
+requires-python = ">=3.11"
+dependencies = [
+    "pytest>=8.3.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+    "allure-pytest>=2.13.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --strict-markers"
+markers = [
+    "positive: positive API scenarios",
+    "negative: negative API scenarios and error handling",
+    "workflow: event-storming seminar workflow scenarios",
+]
