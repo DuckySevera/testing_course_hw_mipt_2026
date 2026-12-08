@@ -5,3 +5,4 @@
 3. [hw3](./hw3/README.md)
 4. [hw4](./hw4/README.md)
 5. [hw5](./hw5/README.md)
+6. [hw6](./hw6/REPORT.md)
